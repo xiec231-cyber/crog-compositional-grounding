@@ -33,3 +33,5 @@ On the frozen color–category suite, fixed-color category-switch accuracy chang
 [Diagnostic design](figure-1-diagnostic.png) · [Model architecture](figure-2-architecture.png) · [Archived mask cases](figure-3-masks.png) · [Real-scene threshold results](figure-5-real-evaluation.png)
 
 The third-party real datasets are obtained separately from their source projects. The package includes the release's data and attribution notes. [Official CROG code](https://github.com/HilbertXu/CROG) · [OCID-VLG](https://github.com/gtziafas/OCID-VLG) · [RealVLG-11B](https://github.com/lif314/RealVLG-R1) · [LABCLIP](https://arxiv.org/abs/2502.03566)
+
+Vector figures: [1](figure-1-diagnostic.svg), [2](figure-2-architecture.svg), [3](figure-3-masks.svg), [4](figure-4-diagnostic.svg), [5](figure-5-real-evaluation.svg).
